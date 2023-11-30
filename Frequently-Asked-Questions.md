@@ -16,5 +16,11 @@ Open an issue via [GitHub Issues](https://github.com/AustinDizzy/wvu-flights/iss
 ### Are all these flights a waste of money?
 Not necessarily. _Sometimes_, believe it or not, chartering an aircraft can be economical (when compared with flying commercial) depending on the time of travel, number of passengers, and destination(s). Although in the end, the definition of "waste" in this case could be personally subjective.
 
+### Instead of spending money on these private flights ... couldn't WVU admins just fly commercial, drive, or meet remotely via Zoom or similar?
+Yes.
+
+### Couldn't the money spent here go elsewhere like academics or institutional support?
+Yes, but WVU admins choose instead to spend it flying private. Additionally, WVU claims that their privately chartered flights are necessary expenses by paying for them using the budget code `401 - Institutional Support - Exec Management`, which further allows them to draw from the pooled `4187 - Tuition & Required E&G Fees Fund` funding source.
+
 ### How can I access the original records in the condition they were released?
 See `WVU-LJA.records.zip` in the [most recent release](https://github.com/AustinDizzy/wvu-flights/releases/latest) to download a .zip file containing the PDFs released by West Virginia University and the West Virginia State Auditor's Office.
