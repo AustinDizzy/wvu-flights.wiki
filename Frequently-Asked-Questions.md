@@ -2,7 +2,7 @@
 Through the power of **\#FOIA** (or in this case, "WVFOIA", specifically [W.Va. Code § 29B-1-1 et. seq.](https://code.wvlegislature.gov/29B-1-1/)) with special thanks to [Walter Hardy](https://twitter.com/2_71828182845) and [Derek Webber](https://twitter.com/@DerekWebberWV) (and of course [me](https://twitter.com/AustinDizzy)).
 
 ### Who pays for these flights?
-West Virginia University pays for all the trips shown in this database from a pooled fund consisting of tuition, fees, and other revenues. Invoice totals can be verified publicly using the [WV Checkbook](https://wvcheckbook.gov).
+West Virginia University pays for all the trips shown in this database from a pooled fund consisting of tuition, fees, and other revenues. Invoice totals can be verified publicly using the [WV Checkbook](https://www.wvcheckbook.gov/).
 
 ### Why does every flight start and end at Latrobe, PA (LBE) if WVU is based in Morgantown, WV which has its own airport (MGW)?
 West Virginia University chose not to contract with a Morgantown-based, or even a West Virginia-based, air charter company. LJ Aviation is based at the [Arnold Palmer Regional Airport (LBE)](https://en.wikipedia.org/wiki/Arnold_Palmer_Regional_Airport) in Latrobe, PA, 51 nautical miles away Morgantown, WV.
