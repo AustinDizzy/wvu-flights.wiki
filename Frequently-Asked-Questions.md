@@ -1,5 +1,5 @@
 ### How did you obtain these records?
-Through the power of **\#FOIA** (or in this case, "WVFOIA", specifically [W.Va. Code § 29B-1-1 et. seq.](https://code.wvlegislature.gov/29B-1-1/)) with special thanks to [Walter Hardy](https://twitter.com/2_71828182845) and [Derek Webber](https://twitter.com/@DerekWebberWV) (and of course [me](https://twitter.com/AustinDizzy)).
+Through the power of **\#FOIA** (or in this case, "WVFOIA", specifically [W.Va. Code § 29B-1-1 et. seq.](https://code.wvlegislature.gov/29B-1-1/)).
 
 ### Who pays for these flights?
 West Virginia University pays for all the trips shown in this database from a pooled fund consisting of tuition, fees, and other revenues. Invoice totals can be verified publicly using the [WV Checkbook](https://www.wvcheckbook.gov/).
