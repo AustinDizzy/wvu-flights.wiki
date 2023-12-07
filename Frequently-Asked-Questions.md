@@ -23,4 +23,4 @@ Yes.
 Yes, but WVU admins choose instead to spend it flying private. Additionally, WVU claims that their privately chartered flights are necessary expenses by paying for them using the budget code `401 - Institutional Support - Exec Management`, which further allows them to draw from the pooled `4187 - Tuition & Required E&G Fees Fund` funding source.
 
 ### How can I access the original records in the condition they were released?
-See `WVU-LJA.records.zip` in the [most recent release](https://github.com/AustinDizzy/wvu-flights/releases/latest) to download a .zip file containing the PDFs released by West Virginia University and the West Virginia State Auditor's Office.
+See `WVU-LJA.records.zip` in the [most recent release](https://github.com/AustinDizzy/wvu-flights/releases/latest) to download a .zip file containing the PDFs released by the West Virginia State Auditor's Office.
