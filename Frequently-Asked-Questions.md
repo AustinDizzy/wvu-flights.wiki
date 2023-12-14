@@ -7,7 +7,7 @@ West Virginia University pays for all the trips shown in this database from a po
 ### Why does every flight start and end at Latrobe, PA (LBE) if WVU is based in Morgantown, WV which has its own airport (MGW)?
 West Virginia University chose not to contract with a Morgantown-based, or even a West Virginia-based, air charter company. LJ Aviation is based at the [Arnold Palmer Regional Airport (LBE)](https://en.wikipedia.org/wiki/Arnold_Palmer_Regional_Airport) in Latrobe, PA, 51 nautical miles away Morgantown, WV.
 
-### Is this all the flights WVU has taken on the aircraft they charter with LJ Aviation?
+### Does this dataset have data from all flights WVU has chartered from LJ Aviation?
 No, this dataset contains only ~800 of some more than 1,000 flights. At least 9 months worth of flight data and invoices are missing entirely, including: 2021-12, 2018-01, 2017-12, 2017-10, 2017-09, 2017-08, 2017-07, more than half of 2015-10, and 2015-09. But if the monthly invoice has been found (see the [Invoices page on the wvu-flights website](https://wvu-flights.pages.dev/invoices/), or the [`invoices` table in the Datasette](https://l.abs.codes/data/wvu-data/flights/invoices), then the trips located on it would have been processed into this dataset.
 
 ### Do the costs shown include ground transportation or hotel accommodations?
