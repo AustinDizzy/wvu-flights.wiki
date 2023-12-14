@@ -27,3 +27,6 @@ Yes, but WVU admins choose instead to spend it flying private. Additionally, WVU
 
 ### How can I access the original records in the condition they were released?
 See `WVU-LJA.records.zip` in the [most recent release](https://github.com/AustinDizzy/wvu-flights/releases/latest) to download a .zip file containing the PDFs released by the West Virginia State Auditor's Office.
+
+### What does the "last updated" date on the wvu-flights website home page mean?
+This is the date that any data was last updated in the database itself in any way.
